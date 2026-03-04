@@ -8,9 +8,28 @@
     body { font-family: sans-serif; max-width: 800px; margin: 0 auto; padding: 40px 20px; }
     h1 { color: #333; }
     p { color: #666; }
+
+    /* Navigation bar */
+    nav {
+      background-color: #333;
+      padding: 12px 20px;
+      margin: -40px -20px 40px;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      margin-right: 24px;
+      font-size: 15px;
+    }
+    nav a:hover { text-decoration: underline; }
   </style>
 </head>
 <body>
+  <nav>
+    <a href="#">Home</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+  </nav>
   <h1>Pipeline Test Site</h1>
   <p>This site is managed by the OpenClaw + Claude Code pipeline.</p>
 </body>
