@@ -22,6 +22,46 @@
       font-size: 15px;
     }
     nav a:hover { text-decoration: underline; }
+
+    /* Hero Section */
+    .hero {
+      background: linear-gradient(135deg, #ff69b4, #ff6eb4);
+      padding: 80px 40px;
+      text-align: center;
+      margin: -40px -20px 40px;
+      border-radius: 0;
+    }
+    .hero h1 {
+      color: #fff;
+      font-size: 48px;
+      margin: 0 0 20px 0;
+      font-weight: bold;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+    }
+    .hero p {
+      color: rgba(255,255,255,0.95);
+      font-size: 18px;
+      margin: 0 0 30px 0;
+    }
+    .hero-btn {
+      display: inline-block;
+      background-color: #fff;
+      color: #ff69b4;
+      padding: 12px 32px;
+      border-radius: 25px;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 16px;
+      transition: all 0.3s ease;
+      border: 2px solid #fff;
+      cursor: pointer;
+    }
+    .hero-btn:hover {
+      background-color: #ff69b4;
+      color: #fff;
+      transform: translateY(-2px);
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
   </style>
 </head>
 <body>
@@ -30,6 +70,12 @@
     <a href="#">About</a>
     <a href="#">Contact</a>
   </nav>
+  
+  <section class="hero">
+    <h1>Built by AI, Reviewed by Humans, Colaboration</h1>
+    <a href="https://github.com" class="hero-btn">View on GitHub</a>
+  </section>
+
   <h1>Pipeline Test Site</h1>
   <p>This site is managed by the OpenClaw + Claude Code pipeline.</p>
 </body>
