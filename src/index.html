@@ -22,6 +22,53 @@
       font-size: 15px;
     }
     nav a:hover { text-decoration: underline; }
+
+    /* Features Section */
+    .features {
+      background-color: #f5f5f5;
+      padding: 60px 20px;
+      margin: 0 -20px;
+    }
+    .features h2 {
+      text-align: center;
+      color: #333;
+      font-size: 32px;
+      margin: 0 0 40px 0;
+    }
+    .features-grid {
+      display: flex;
+      gap: 24px;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    .feature-card {
+      flex: 1;
+      background: #fff;
+      border-radius: 12px;
+      padding: 32px 24px;
+      text-align: center;
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    }
+    .feature-card .icon {
+      font-size: 40px;
+      margin-bottom: 16px;
+    }
+    .feature-card h3 {
+      color: #333;
+      font-size: 20px;
+      margin: 0 0 12px 0;
+    }
+    .feature-card p {
+      color: #666;
+      font-size: 15px;
+      margin: 0;
+      line-height: 1.5;
+    }
+    @media (max-width: 600px) {
+      .features-grid {
+        flex-direction: column;
+      }
+    }
   </style>
 </head>
 <body>
@@ -30,6 +77,27 @@
     <a href="#">About</a>
     <a href="#">Contact</a>
   </nav>
+  <section class="features">
+    <h2>What We Build</h2>
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="icon">🤖</div>
+        <h3>AI Powered</h3>
+        <p>Claude Code writes the code autonomously</p>
+      </div>
+      <div class="feature-card">
+        <div class="icon">👀</div>
+        <h3>Human Reviewed</h3>
+        <p>Every PR reviewed before merging</p>
+      </div>
+      <div class="feature-card">
+        <div class="icon">🚀</div>
+        <h3>Auto Deployed</h3>
+        <p>Merged code ships automatically</p>
+      </div>
+    </div>
+  </section>
+
   <h1>Pipeline Test Site</h1>
   <p>This site is managed by the OpenClaw + Claude Code pipeline.</p>
 </body>
